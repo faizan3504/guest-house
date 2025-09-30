@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to our Guest House. Book rooms, view photos, and contact us.">
+    <title>Guest House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#home"   class="logo">Faizan Guest<span> House</span></a>
+            <nav class="nav" id="nav">
+                <a href="#home">Home</a>
+                <a href="#rooms">Rooms</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#booking">Book</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <h1>Relax at Faizan Guest House</h1>
+                    <p>Comfortable rooms, lush lawn, and warm hospitality. Book your stay today.</p>
+                    <div class="hero-cta">
+                        <a href="#booking" class="btn primary">Book Now</a>
+                        <a href="#gallery" class="btn">View Gallery</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <img loading="lazy" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1600&auto=format&fit=crop" alt="Guest house exterior">
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container features-grid">
+                <div class="feature">
+                    <div class="icon">🏡</div>
+                    <h3>Homely Comfort</h3>
+                    <p>Neat, airy rooms with all essentials for a relaxing stay.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon">🌿</div>
+                    <h3>Green Lawn</h3>
+                    <p>Spacious lawn perfect for morning tea and evening walks.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon">📶</div>
+                    <h3>Free Wi‑Fi</h3>
+                    <p>Reliable internet access across the property.</p>
+                </div>
+                <div class="feature">
+                    <div class="icon">🛎️</div>
+                    <h3>Friendly Staff</h3>
+                    <p>We are here to help—local tips, transport and more.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="rooms" id="rooms">
+            <div class="container">
+                <h2 class="section-title">Our Rooms</h2>
+                <div class="availability-controls">
+                    <label>
+                        Check‑in
+                        <input type="date" id="availCheckin">
+                    </label>
+                    <label>
+                        Check‑out
+                        <input type="date" id="availCheckout">
+                    </label>
+                    <button class="btn small" id="refreshAvailability">Check Availability</button>
+                </div>
+                <div class="rooms-grid">
+                    <article class="room-card" data-room-id="2" data-room-type="Deluxe">
+                        <div class="room-status"><span class="badge" data-status>Loading…</span></div>
+                        <img loading="lazy" src="https://media.istockphoto.com/id/2170007045/photo/a-luxury-modern-dining-room-with-a-potted-plant-in-front-of-a-white-blank-wall-and-dining.webp?a=1&b=1&s=612x612&w=0&k=20&c=OXsj5RIZWLb0_RmADdpFImXNsGHE8EV00AM0oh5fujw=" alt="Deluxe Room">
+                        <div class="room-body">
+                            <h3>Deluxe Room</h3>
+                            <p>Queen bed, ensuite bath, garden view. Ideal for couples.</p>
+                            <div class="room-meta">
+                                <span>2 Guests</span>
+                                <span>Breakfast Included</span>
+                            </div>
+                            <a href="#booking" class="btn small book-btn">Book</a>
+                        </div>
+                    </article>
+                    <article class="room-card" data-room-id="3" data-room-type="Family Suite">
+                        <div class="room-status"><span class="badge" data-status>Loading…</span></div>
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1600&auto=format&fit=crop" alt="Family Suite">
+                        <div class="room-body">
+                            <h3>Family Suite</h3>
+                            <p>Two bedrooms, lounge area, balcony. Perfect for families.</p>
+                            <div class="room-meta">
+                                <span>4 Guests</span>
+                                <span>Kitchenette</span>
+                            </div>
+                            <a href="#booking" class="btn small book-btn">Book</a>
+                        </div>
+                    </article>
+                    <article class="room-card" data-room-id="1" data-room-type="Standard">
+                        <div class="room-status"><span class="badge" data-status>Loading…</span></div>
+                        <img loading="lazy" src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=1600&auto=format&fit=crop" alt="Standard Room">
+                        <div class="room-body">
+                            <h3>Standard Room</h3>
+                            <p>Cozy and affordable with all essentials for a short stay.</p>
+                            <div class="room-meta">
+                                <span>2 Guests</span>
+                                <span>Air Conditioning</span>
+                            </div>
+                            <a href="#booking" class="btn small book-btn">Book</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                <div class="gallery-grid">
+                    <img loading="lazy" class="gallery-item" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1200&auto=format&fit=crop" alt="Lawn">
+                    <img loading="lazy" class="gallery-item" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=1200&auto=format&fit=crop" alt="Exterior">
+                    <img loading="lazy" class="gallery-item" src="https://media.istockphoto.com/id/2208103079/photo/comfortable-large-bed-in-beautiful-room-interior-design.webp?a=1&b=1&s=612x612&w=0&k=20&c=HNNomFZiXwvxAR_BOruTjfX_DStK0kDmnntanYOIM1w=" alt="Bedroom">
+                    <img loading="lazy" class="gallery-item" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1200&auto=format&fit=crop" alt="Dining">
+                    <img loading="lazy" class="gallery-item" src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop" alt="Lobby">
+                    <img loading="lazy" class="gallery-item" src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1200&auto=format&fit=crop" alt="Garden">
+                </div>
+            </div>
+            <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+                <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+                <img id="lightboxImg" alt="Expanded view">
+            </div>
+        </section>
+
+        <section class="booking" id="booking">
+            <div class="container">
+                <h2 class="section-title">Book Your Stay</h2>
+                <form class="form" id="bookingForm">
+                    <div class="form-row">
+                        <label>
+                            Full Name
+                            <input type="text" name="name" required placeholder="Your full name">
+                        </label>
+                        <label>
+                            Email
+                            <input type="email" name="email" required placeholder="you@example.com">
+                        </label>
+                    </div>
+                    <div class="form-row">
+                        <label>
+                            Check‑in
+                            <input type="date" name="checkin" id="bookingCheckin" required>
+                        </label>
+                        <label>
+                            Check‑out
+                            <input type="date" name="checkout" id="bookingCheckout" required>
+                        </label>
+                    </div>
+                    <div class="form-row">
+                        <label>
+                            Guests
+                            <select name="guests" required>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                            </select>
+                        </label>
+                        <label>
+                            Room Type
+                            <select name="room" id="bookingRoom" required>
+                                <option value="Standard">Standard</option>
+                                <option value="Deluxe">Deluxe</option>
+                                <option value="Family Suite">Family Suite</option>
+                            </select>
+                        </label>
+                    </div>
+                    <label>
+                        Special Requests (optional)
+                        <textarea name="message" rows="4" placeholder="Any specific requests"></textarea>
+                    </label>
+                    <div class="form-actions">
+                        <button type="submit" class="btn primary">Request Booking</button>
+                        <p class="form-note">We will confirm availability by email.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-card">
+                    <h2 class="section-title">Contact Us</h2>
+                    <p>Address: flat no g88 f5 steet no 11 Islamabad</p>
+                    <p>Phone: <a href="tel:+923119467375">+92 311 9467375</a></p>
+                    <p>Email: <a href="mailto:faizanahmadkhan606@gmail.com">faizanahmadkhan606@gmail.com</a></p>
+                    <form class="form" id="contactForm">
+                        <label>
+                            Your Name
+                            <input type="text" name="name" required placeholder="Full name">
+                        </label>
+                        <label>
+                            Your Email
+                            <input type="email" name="email" required placeholder="you@example.com">
+                        </label>
+                        <label>
+                            Message
+                            <textarea name="message" rows="4" required placeholder="How can we help?"></textarea>
+                        </label>
+                        <div class="form-actions">
+                            <button type="submit" class="btn">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+                <div class="map-card">
+                    <iframe title="Map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3314.953518893214!2d73.04958311519135!3d33.72759338069011!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbf818de55555%3A0xe80f07c14cb1c57f!2sUniversal%20Service%20Fund%20(USF)%2C%20Evacuee%20Trust%20Complex%2C%20Agha%20Khan%20Road%2C%20Islamabad!5e0!3m2!1sen!2s!4v1706692635243!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Faizan Guest House. All rights reserved.</p>
+            <div class="socials">
+                <a href="#" aria-label="Facebook">fb</a>
+                <a href="#" aria-label="Instagram">ig</a>
+                <a href="#" aria-label="Twitter">tw</a>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
